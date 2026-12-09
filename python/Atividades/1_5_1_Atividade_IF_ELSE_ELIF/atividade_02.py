@@ -6,7 +6,7 @@
 #Nota de 5 até 6,9: recuperação.
 #Nota de 7 até 10: aprovado.
 try:
-    nota = float(input("Digite a nota do aluno (0 a 10): "))
+    nota = float(input("Digite a nota do aluno (0 a 10): ").replace(",", "."))
     
     if nota < 0 or nota > 10:
         print("Nota inválida.")

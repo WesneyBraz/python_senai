@@ -7,7 +7,7 @@
 #Acima de 30 °C: muito quente.
 
 try:
-    temperatura = float(input("Digite a temperatura em graus Celsius: "))
+    temperatura = float(input("Digite a temperatura em graus Celsius: ").replace(",", "."))
     
     if temperatura < 0:
         print("A temperatura está congelante.")

@@ -6,7 +6,7 @@
 #Acima de R$ 100,00 até R$ 500,00: 10% de desconto.
 #Acima de R$ 500,00: 15% de desconto.
 try:
-    valor_compra = float(input("Digite o valor da compra: R$ "))
+    valor_compra = float(input("Digite o valor da compra: R$ ").replace(",", "."))
     
     if valor_compra < 0:
         print("Compra inválida.")

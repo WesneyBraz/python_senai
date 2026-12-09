@@ -3,8 +3,8 @@
 #Crie um programa capaz de calcular a velocidade média de um veíoculo. considere a fórmula da velocidade média abaixo: 
 #Velocidade Média = Distância / Tempo
 
-distancia = float(input("Digite a distância percorrida (em km): "))
-tempo = float(input("Digite o tempo gasto (em horas): "))
+distancia = float(input("Digite a distância percorrida (em km): ").replace(",", "."))
+tempo = float(input("Digite o tempo gasto (em horas): ").replace(",", "."))
 
 if tempo != 0:
     velocidade_media = distancia / tempo

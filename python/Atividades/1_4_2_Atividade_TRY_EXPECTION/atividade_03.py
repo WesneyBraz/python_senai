@@ -4,8 +4,8 @@
 #Solicite o preço do produto e o percentual de desconto. Se os valores forem inválidos, apresente uma mensagem de erro. 
 
 try:
-    preco = float(input("Digite o preço do produto: "))
-    desconto = float(input("Digite o percentual de desconto (em %): "))
+    preco = float(input("Digite o preço do produto: ").replace(",", "."))
+    desconto = float(input("Digite o percentual de desconto (em %): ").replace(",", "."))
     
     if preco < 0 or desconto < 0:
         raise ValueError("Valores negativos não são permitidos.")

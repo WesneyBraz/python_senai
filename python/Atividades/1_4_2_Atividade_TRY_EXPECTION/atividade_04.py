@@ -3,9 +3,9 @@
 #Desenvolva um programa que solicite três notas de um aluno, calcule a média e informe se ele foi aprovado ou reprovado. Caso o usuário informe #valores inválidos, o programa deverá apresenta uma mensagem de erro.
 
 try:
-    nota1 = float(input("Digite a primeira nota: "))
-    nota2 = float(input("Digite a segunda nota: "))
-    nota3 = float(input("Digite a terceira nota: "))
+    nota1 = float(input("Digite a primeira nota: ").replace(",", "."))
+    nota2 = float(input("Digite a segunda nota: ").replace(",", "."))
+    nota3 = float(input("Digite a terceira nota: ").replace(",", "."))
     
     if nota1 < 0 or nota2 < 0 or nota3 < 0:
         raise ValueError("Notas negativas não são permitidas.")

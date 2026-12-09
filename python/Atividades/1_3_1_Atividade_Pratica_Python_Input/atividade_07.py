@@ -4,6 +4,6 @@
 
 nome = input("Digite o nome do cliente: ")
 idade = int(input("Digite a idade do cliente: "))
-peso = float(input("Digite o peso do cliente: "))
+peso = float(input("Digite o peso do cliente: ").replace(",", "."))
 
 print("O cliente", nome, "tem", idade, "anos e pesa", peso, "kg.")

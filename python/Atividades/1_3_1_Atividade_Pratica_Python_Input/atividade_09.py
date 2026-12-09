@@ -4,9 +4,9 @@
 #Lei da Gravitação Universal de Newton: F = G * (m1 * m2) / d^2.
 
 G = 6.67 * 10**-11 
-m1 = float(input("Digite a massa do primeiro corpo (em kg): "))
-m2 = float(input("Digite a massa do segundo corpo (em kg): "))  
-d = float(input("Digite a distância entre os corpos (em metros): "))
+m1 = float(input("Digite a massa do primeiro corpo (em kg): ").replace(",", "."))
+m2 = float(input("Digite a massa do segundo corpo (em kg): ").replace(",", "."))  
+d = float(input("Digite a distância entre os corpos (em metros): ").replace(",", "."))
 if d != 0:
     F = G * (m1 * m2) / d**2
     print("A força gravitacional entre os corpos é:", F, "N")
